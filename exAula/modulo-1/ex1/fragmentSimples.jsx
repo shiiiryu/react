@@ -1,5 +1,3 @@
-import { Fragment } from "react";
-
 function GreetingFragment() {
     const nome = "eduardo";
     return (

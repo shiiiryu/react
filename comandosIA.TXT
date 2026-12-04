@@ -1,0 +1,14 @@
+
+Crie exercícios propostos do curso "Certificação em bibliotecas de desenvolvimento front-end - FreeCodeCamp" para cada aula nos módulos e sub-módulos, seguindo o nivel e conceitos aprendidos .
+Não dê respostas.
+Cada questão deve conter um enunciado claro.
+
+Não seguir automaticamente a lista antiga de 30 aulas de Bootstrap, jQuery, Sass, React e Redux.
+
+Utilizar os módulos e submódulos efetivamente disponíveis na nova certificação.
+
+Criar exercícios em português para cada conteúdo publicado.
+
+Manter nomes técnicos em inglês, como useState, useEffect, props, state, Redux, React e Bootstrap.
+
+Não inventar exercícios para aulas que ainda não foram publicadas.
