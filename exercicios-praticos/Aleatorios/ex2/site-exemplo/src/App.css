@@ -1,0 +1,45 @@
+header {
+  border-bottom: 1px solid #ccc;
+  padding: 16px;
+}
+
+main {
+  flex: 1;
+  padding: 16px;
+}
+
+.container-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 5%;
+}
+
+.container-counter button {
+  padding: 8px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  &:hover {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+}
+
+.container-props {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 5%;
+}
+
+.container-props aside {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 16px;
+  width: 300px;
+  text-align: left;
+}
